@@ -1,0 +1,20 @@
+# Copie este archivo como config/db.properties y complete los datos.
+# config/db.properties está en .gitignore: nunca se sube al repositorio.
+#
+# CQRS: hay una base para ESCRITURA (comandos) y otra para LECTURA
+# (consultas), cada una con su propio usuario de MySQL.
+#
+# También se pueden usar variables de entorno, que tienen prioridad:
+#   TIENDA_DB_ESCRITURA_URL, TIENDA_DB_ESCRITURA_USUARIO, TIENDA_DB_ESCRITURA_CONTRASENA
+#   TIENDA_DB_LECTURA_URL,   TIENDA_DB_LECTURA_USUARIO,   TIENDA_DB_LECTURA_CONTRASENA
+#
+# sslMode=REQUIRED cifra la conexión con TLS. En producción use
+# sslMode=VERIFY_IDENTITY con el certificado del servidor configurado.
+
+escritura.url=jdbc:mysql://localhost:3306/tienda_v2?sslMode=REQUIRED&serverTimezone=UTC
+escritura.usuario=tienda_escritura
+escritura.contrasena=cambia_contrasena_escritura
+
+lectura.url=jdbc:mysql://localhost:3306/tienda_v2_lectura?sslMode=REQUIRED&serverTimezone=UTC
+lectura.usuario=tienda_lectura
+lectura.contrasena=cambia_contrasena_lectura

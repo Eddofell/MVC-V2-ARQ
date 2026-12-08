@@ -1,0 +1,11 @@
+**/nbproject/private/
+**/nbproject/Makefile-*.mk
+**/nbproject/Package-*.bash
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+# Configuración local y logs (versión 2)
+config/db.properties
+logs/
